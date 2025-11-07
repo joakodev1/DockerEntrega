@@ -1,0 +1,26 @@
+# Entornos Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos Node
+node_modules/
+dist/
+build/
+
+# Archivos de entorno / credenciales
+.env
+.env.*
+*.sqlite3
+
+# Archivos de Docker / datos
+postgres_data/
+pgdata/
+*.log
+
+# Sistema / editor
+.vscode/
+.idea/
+.DS_Store
